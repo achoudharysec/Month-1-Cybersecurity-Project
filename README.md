@@ -1,13 +1,13 @@
 # Month 1 Cybersecurity Mini-Project: Penetration Testing Lab on Kali Linux
 
 ## Overview
-Personal cybersecurity lab built around **Kali Linux Rolling 2026.3** (physical dual-boot with Windows) for **Penetration Testing / Offensive Security**, paired with an isolated **Active Directory** lab environment from TCM Security's *Practical Ethical Hacking* training[cite: 2, 3, 14, 18]. The repository documents base hardware/network setup, environment customisation, three hardening changes, three validations, a local recovery backup procedure, Active Directory lab notes, and a chronological change log[cite: 3, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27].
+Personal cybersecurity lab built around **Kali Linux Rolling 2026.3** (physical dual-boot with Windows) for **Penetration Testing / Offensive Security**, paired with an isolated **Active Directory** lab environment from TCM Security's *Practical Ethical Hacking* training. The repository documents base hardware/network setup, environment customisation, three hardening changes, three validations, a local recovery backup procedure, Active Directory lab notes, and a chronological change log.
 
 ## Lab Snapshot
 * **Host OS:** Kali GNU/Linux Rolling 2026.3 (`7.2.15+kali-amd64`, XFCE, `x86_64`) on physical hardware
 * **Hardware:** Intel Core i7-13700HX, ~16 GB RAM, ~477 GB total storage (~253 GB Kali root, 4 GB swap)
 * **Focus Area:** Penetration Testing / Offensive Security
-* **Virtualisation & AD Lab:** VMware isolated virtual networking (`vmnet1`, `vmnet8`) and TCM Security AD lab notes (`MARVEL.local`)[cite: 14, 15, 16, 18, 25]
+* **Virtualisation & AD Lab:** VMware isolated virtual networking (`vmnet1`, `vmnet8`) and TCM Security AD lab notes (`MARVEL.local`)
 
 ## Repository Structure
 | Folder / File | Purpose |
