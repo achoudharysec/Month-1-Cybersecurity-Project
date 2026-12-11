@@ -19,7 +19,7 @@ Personal cybersecurity lab built around **Kali Linux Rolling 2026.3** (physical 
 | `05-Recovery/` | Local `.tar.gz` config backup, restore steps, and VMware snapshot scope (`recovery-procedure.md`) |
 | `06-Active-Directory-Lab/` | AD lab architecture, LLMNR/NTLMv2/Hashcat notes, and mitigations (`lab-architecture.md`, `attack-demonstration.md`, `mitigation-and-validation.md`) |
 | `07-Change-Log/` | Chronological record of host changes and verification (`change-log.md`) |
-| `Screenshots/` | Sanitised supporting screenshots[cite: 4, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27] |
+| `Screenshots/` | Sanitised supporting screenshots |
 
 ## Highlights Implemented
 * **Hardening (3/3):** Enabled `ufw` (`deny incoming`, `allow outgoing`, `deny routed`, `allow 22/tcp`), applied targeted `--only-upgrade` updates to core security packages (`ca-certificates`, `openssh-server`, `openssl`, `sudo`), and locked `/etc/ssh/sshd_config` to `0600`[cite: 19, 20, 21, 27].
