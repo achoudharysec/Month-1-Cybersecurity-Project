@@ -1,7 +1,7 @@
 # Month 1 Cybersecurity Mini-Project: Penetration Testing Lab on Kali Linux
 
 ## Overview
-Personal cybersecurity lab built around **Kali Linux Rolling 2026.3** (physical dual-boot with Windows) for **Penetration Testing / Offensive Security**, paired with an isolated **Active Directory** lab environment from TCM Security's *Practical Ethical Hacking* training. The repository documents base hardware/network setup, environment customisation, three hardening changes, three validations, a local recovery backup procedure, Active Directory lab notes, and a chronological change log.
+Personal cybersecurity lab built around **Kali Linux Rolling 2026.3** (physical dual-boot with Windows) for **Penetration Testing / Offensive Security**, paired with an isolated **Active Directory** lab environment from TCM Security's *Practical Ethical Hacking* training. The repository documents base hardware/network setup, environment customisation, three hardening changes, three validations, a local recovery backup procedure, Active Directory lab architecture and attack/mitigation notes, and a chronological change log.
 
 ## Lab Snapshot
 * **Host OS:** Kali GNU/Linux Rolling 2026.3 (`7.2.15+kali-amd64`, XFCE, `x86_64`) on physical hardware
@@ -17,14 +17,15 @@ Personal cybersecurity lab built around **Kali Linux Rolling 2026.3** (physical 
 | `03-System-Hardening/` | UFW firewall, targeted security package upgrades, and `sshd_config` `0600` permissions (`hardening-1.md` to `hardening-3.md`) |
 | `04-Validation/` | Firewall, network/DNS, and `/etc/shadow` privilege boundary checks (`validation-results.md`) |
 | `05-Recovery/` | Local `.tar.gz` config backup, restore steps, and VMware snapshot scope (`recovery-procedure.md`) |
-| `06-Active-Directory-Lab/` | AD lab architecture, LLMNR/NTLMv2/Hashcat notes, and mitigations (`lab-architecture.md`, `attack-demonstration.md`, `mitigation-and-validation.md`) |
+| `06-Active-Directory-Lab/` | AD lab architecture, LLMNR/Net-NTLMv2/Hashcat notes, and mitigations (`lab-architecture.md`, `attack demonstration.md`, `mitigation-and-validation.md`) |
 | `07-Change-Log/` | Chronological record of host changes and verification (`change-log.md`) |
-| `Screenshots/` | Sanitised supporting screenshots |
+| `Screenshots/` | Supporting screenshots for hardening, validation, recovery, and lab notes |
 
 ## Highlights Implemented
-* **Hardening (3/3):** Enabled `ufw` (`deny incoming`, `allow outgoing`, `deny routed`, `allow 22/tcp`), applied targeted `--only-upgrade` updates to core security packages (`ca-certificates`, `openssh-server`, `openssl`, `sudo`), and locked `/etc/ssh/sshd_config` to `0600`[cite: 19, 20, 21, 27].
-* **Validation (3/3):** Verified active `ufw` rules, `wlan0`/`vmnet1`/`vmnet8`/DNS status, and non-root `Permission denied` enforcement on `/etc/shadow`[cite: 22].
-* **Recovery:** Created `~/kali-lab-backup/kali-hardening-configs.tar.gz` and documented restoration plus VMware snapshot boundaries[cite: 6, 23].
+* **Hardening (3/3):** Enabled `ufw` (`deny incoming`, `allow outgoing`, `deny routed`, `allow 22/tcp`), applied targeted `--only-upgrade` updates to core security packages (`ca-certificates`, `openssh-server`, `openssl`, `sudo`), and locked `/etc/ssh/sshd_config` to `0600`.
+* **Validation (3/3):** Verified active `ufw` rules, `wlan0`/`vmnet1`/`vmnet8`/DNS status, and non-root `Permission denied` enforcement on `/etc/shadow`.
+* **Recovery:** Created `~/kali-lab-backup/kali-hardening-configs.tar.gz` and documented restoration plus VMware snapshot boundaries.
+* **Active Directory Lab Notes:** Documented isolated lab architecture (`MARVEL.local`), LLMNR poisoning, Responder Net-NTLMv2 capture, Hashcat mode `5600` workflow, and defensive mitigations.
 
 ## Scope & Safety Notice
-All Active Directory concepts, attack notes, and defensive controls belong strictly to authorised, isolated lab learning[cite: 25]. Raw hashes, plaintext credentials, private keys, VM disk images (`.vmdk`), VM snapshots, and unredacted personal or home-network identifiers are excluded[cite: 4].
+All Active Directory concepts, attack notes, and defensive controls belong strictly to authorised, isolated lab learning. VM disk images (`.vmdk`), VM snapshots, private keys, and unredacted sensitive credentials or identifiers are excluded.
