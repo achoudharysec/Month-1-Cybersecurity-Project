@@ -1,7 +1,5 @@
 ## LLMNR Poisoning, Net-NTLMv2 Capture & Hashcat Notes
 
-> **Status Note:** Summarised from existing lab PDF notes (`LLMNR Poisoning Overview`, `Capturing NTLMv2 Hashes with Responder`, and `Password Cracking With Hashcat`) for educational documentation.
-
 ### 1. How LLMNR Poisoning Works
 - When DNS cannot resolve a target name (such as `\\fileserver`), Windows clients can fall back to LLMNR over UDP port `5355` (multicast `224.0.0.252`) to ask local hosts for the name.
 - Because LLMNR lacks built-in authentication of responses, a host listening on the segment can answer the query and prompt the client to authenticate over SMB.
